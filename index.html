@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expensio Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <aside class="sidebar">
+        <div class="profile">
+          <div class="avatar"></div>
+          <p class="user-name">Janice Chandler</p>
+        </div>
+        <nav class="nav-menu">
+          <a href="#" class="nav-item active">Home</a>
+          <a href="#" class="nav-item">Expenses</a>
+          <a href="#" class="nav-item">Trips</a>
+          <a href="#" class="nav-item">Approvals</a>
+          <a href="#" class="nav-item">Settings</a>
+          <a href="#" class="nav-item">Support</a>
+        </nav>
+        <div class="logo">EXPENSION</div>
+      </aside>
+
+      <main class="main-content">
+        <!-- Inputs для добавления расходов -->
+        <div class="inp">
+          <input class="subjectInput" type="text" placeholder="Subject" />
+          <input class="employeeInput" type="text" placeholder="Employee" />
+          <input class="teamInput" type="text" placeholder="Team" />
+          <input class="amountInput" type="text" placeholder="Amount" />
+          <button class="btnn">Add</button>
+        </div>
+
+        <!-- Recent Expenses -->
+        <div class="cardrecent-expenses">
+          <h3>Recent Expenses</h3>
+          <div class="table">
+            <div class="linetop">
+              <p>Subject</p>
+              <p>Employee</p>
+              <p>Team</p>
+              <p>Amount</p>
+              <p>Action</p>
+            </div>
+            <div class="line"></div>
+          </div>
+          <p style="margin-top: 10px; font-weight: 600">
+            Total: $<span id="total-amount">0.00</span>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
